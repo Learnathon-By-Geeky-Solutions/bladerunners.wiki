@@ -18,9 +18,6 @@
 ## 💳 Escrow Payment System
 - Clients release payments upon successful milestone completion, ensuring security for both parties.
 
-## 📊 Admin Dashboard
-- Admins can monitor performance, verify accounts, and manage platform activities.
-
 ---
 
 ### 📦 Future Enhancements
