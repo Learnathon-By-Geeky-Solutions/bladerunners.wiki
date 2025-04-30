@@ -1,5 +1,5 @@
-- 🏠 [Home](home.md)
-- 📘 [Project Overview](project-overview.md)
+- 🏠 [Home](Home)
+- 📘 [Project Overview](Project-Overview)
 - 🛠️ [Tech Stack](tech-stack.md)
 - 🚀 [Getting Started](getting-started.md)
 - ✨ [Features](features.md)
